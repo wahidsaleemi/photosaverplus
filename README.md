@@ -1,6 +1,8 @@
 # PhotoSaverPlus
 
 A lightweight, standalone Windows photo slideshow screensaver (`PhotoSaverPlus.scr`) inspired by the built-in Windows *Photos* screensaver, with multi-folder support, resolution filtering, favorites/exclusions, and a modern dark-studio Settings UI.
+<img width="684" height="966" alt="image" src="https://github.com/user-attachments/assets/54acf0ab-2732-4c3e-bcb9-112c536ef61a" />
+
 
 ## Features
 - **Native Windows Screen Saver Integration:** Works directly inside Windows *Screen Saver Settings* (configurable Wait timer, live miniature Preview, Settings dialog, and logon-screen resume).
